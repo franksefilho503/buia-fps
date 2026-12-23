@@ -2,7 +2,7 @@
 
 Aplicativo de Android que mostra o FPS real do jogo na tela, enquanto você joga.
 
-**[Baixar o Buia FPS](https://github.com/franksefilho503/buia-fps/releases/latest/download/Buia-FPS.apk)**
+**[Baixar o Buia FPS](https://github.com/franksefilho503/buia-fps/raw/main/Buia-FPS.apk)**
 
 ## Do que precisa
 
