@@ -49,6 +49,7 @@ input::placeholder{color:#5a6a61;font-weight:400}
 #lista{background:#fff;color:var(--pt)}
 #lista button{display:block;width:100%;min-height:48px;text-align:left;padding:0 14px;background:none;border-top:1px solid #c9d6cd;font-weight:500}
 .vai{min-height:62px;padding:0 30px;background:var(--am);color:var(--pt);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);text-decoration:none;display:flex;align-items:center;justify-content:center}
+@media (max-width:350px){.vai{font-size:24px;padding:0 20px}}
 .vai:focus-visible{outline-color:var(--pt);outline-offset:-8px}
 .esc{background:var(--pt);color:#fff}.esc:focus-visible{outline-color:#fff}
 .erro{background:#fff;color:#8f2810;padding:10px 14px;font-weight:600}
@@ -188,7 +189,7 @@ function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if
 function pal(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\b(sansung|sansumg|samsumg|sansug)/g,'samsung').replace(/\b(xiomi|xaomi|xiaome|xiome|shaomi)/g,'xiaomi').replace(/\b(redimi|redme|redmy)/g,'redmi').replace(/\b(ifone|iphon|aifone|iphones)\b/g,'iphone').replace(/\bmotorolla/g,'motorola').replace(/\b(galaxy|moto|motorola|samsung|xiaomi|redmi|poco|iphone|realme|tecno|infinix|note)(?=\d|[a-gmsx]\d)/g,'$1 ').split(/[^a-z0-9]+/).filter(Boolean)}
 function limpa(s){return pal(s).join('')}
 function marca(s){var k=' '+pal(s).join(' ')+' ';
-if(/ (iphone|apple) /.test(k))return'iphone';if(/ (samsung|galaxy) /.test(k))return'samsung';
+if(/ (iphone|apple) /.test(k))return'iphone';if(/ (samsung|galaxy) |^ [sa]\d{1,2} /.test(k))return'samsung';
 if(/ (xiaomi|redmi|poco|mi) /.test(k))return'xiaomi';if(/ (moto|motorola) |^ edge /.test(k))return'motorola';
 if(/ (realme|tecno|spark|pova) /.test(k))return'realme';return'outro'}
 var MARCAS=['samsung','galaxy','motorola','moto','xiaomi','redmi','poco','iphone','apple','realme','tecno','infinix'];
@@ -207,7 +208,7 @@ return r.length?null:{b:marca(s)}}
 
 function pergunta(k){var f=el('fieldset');f.appendChild(el('legend',Q[k][0]));var d=el('div',null,'ops');
 Q[k][1].forEach(function(o){var b=el('button',o[1]);b.type='button';b.setAttribute('aria-pressed',String(S[k]===o[0]));
-b.onclick=function(){S[k]=o[0];if(k==='hz')S.auto=false;Array.prototype.forEach.call(d.children,function(c){c.setAttribute('aria-pressed',String(c===b))});if(k==='emul')campos();velho()};d.appendChild(b)});
+b.onclick=function(){S[k]=o[0];if(k==='hz'){S.auto=false;S.man=o[0]}Array.prototype.forEach.call(d.children,function(c){c.setAttribute('aria-pressed',String(c===b))});if(k==='emul')campos();velho()};d.appendChild(b)});
 f.appendChild(d);return f}
 function medir(){return S.m==='mob'||(S.m==='emu'&&S.emul==='o')}
 function campos(){$('f-cel').hidden=S.m!=='cel';$('f-dpi').hidden=S.m!=='emu'||medir();$('f-med').hidden=!medir()}
@@ -221,7 +222,7 @@ function velho(){$('res').hidden=true;$('erro').hidden=true;$('img').hidden=true
 function modelo(m){$('modelo').value=m.n;$('lista').replaceChildren();aplica(m)}
 function aplica(m){S.auto=true;S.hz=String(m.h);tela();$('achou').textContent='Achei. A tela dele costuma ser de '+m.h+' Hz'+(m.h===120?' ou mais':'')+'. Se a tua for diferente, troca embaixo.'}
 $('modelo').addEventListener('input',function(){velho();var v=this.value,r=busca(v),e=exato(v);
-if(S.auto){S.auto=false;S.hz='x';tela()}
+if(S.auto){S.auto=false;S.hz=S.man||'x';tela()}
 if(e)aplica(e);else $('achou').textContent=limpa(v).length>1&&!r.length?(marca(v)==='outro'?'Esse eu não tenho na lista. Vou usar a faixa geral.':'Esse eu não tenho na lista. Vou usar a faixa da marca.'):'';
 if(e&&r.length===1)r=[];r=r.slice(0,6);
 $('lista').replaceChildren.apply($('lista'),r.map(function(m){var b=el('button',m.n);b.type='button';b.onclick=function(){velho();modelo(m)};return b}))});
