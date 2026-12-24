@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Buia Sensi: sensi de Free Fire pro teu celular</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pesquisa o teu celular e pega a tua sensi de Free Fire de graça. Também tem pra emulador e mobilador.">
+<meta property="og:title" content="Buia Sensi: sensi de Free Fire pro teu celular">
+<meta property="og:description" content="Pesquisa o teu celular e pega a tua sensi de graça.">
+<meta name="theme-color" content="#ffd23f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--am:#ffd23f;--pt:#14201a;--vd:#0e5a33;--ve:#0a4326;--lr:#b8371a}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--am);color:var(--pt);font:400 17px/1.4 Barlow,system-ui,sans-serif;overflow-x:clip}
+main{max-width:520px;margin:0 auto;background:var(--am);overflow-x:clip}
+h1,h2,.t{font-family:'Barlow Condensed',Impact,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;margin:0;line-height:.86}
+h1{font-size:clamp(72px,25vw,130px);letter-spacing:-1px}
+h2{font-size:clamp(38px,12vw,54px)}
+h3{font-size:18px;font-weight:600;margin:0}
+p{margin:0}
+a{color:inherit}
+button,input{font:inherit;color:inherit;border-radius:0}
+button{cursor:pointer;border:0}
+:focus-visible{outline:4px solid #fff;outline-offset:2px}
+.claro :focus-visible{outline-color:var(--pt)}
+.bloco{padding:64px 18px 72px;margin-top:-36px;position:relative;display:flex;flex-direction:column;gap:22px}
+.d{clip-path:polygon(0 36px,100% 0,100% 100%,0 100%)}
+.e{clip-path:polygon(0 0,100% 36px,100% 100%,0 100%)}
+.verde{background:var(--vd);color:#fff}.preto{background:var(--pt);color:#fff}.verm{background:#8f2810;color:#fff}
+.topo{padding:0 18px 50px;position:relative}
+.topo nav{display:flex;justify-content:space-between}
+.topo nav a,.liga{min-height:46px;display:inline-flex;align-items:center;font-weight:600}
+.topo p{font-weight:600;font-size:18px;margin-top:14px;max-width:17em}
+.abas{display:grid;grid-template-columns:repeat(3,1fr)}
+.abas button,.ops button{min-height:52px;padding:4px;font-weight:600;color:#fff;background:var(--ve)}
+.abas button{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:23px;background:none;border-bottom:5px solid var(--ve)}
+.abas [aria-pressed=true]{border-color:var(--am);color:var(--am)}
+.ops{display:flex;gap:3px;margin-top:9px}
+.ops button{flex:1;line-height:1.15}
+.ops [aria-pressed=true]{background:var(--am);color:var(--pt)}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend,label{font-weight:600;font-size:19px;padding:0}
+input{width:100%;min-height:56px;margin-top:9px;border:0;border-bottom:5px solid var(--am);background:#fff;color:var(--pt);padding:0 14px;font-weight:600;font-size:18px}
+input::placeholder{color:#5a6a61;font-weight:400}
+.nota{font-size:15px;margin-top:7px}
+#lista{background:#fff;color:var(--pt)}
+#lista button{display:block;width:100%;min-height:48px;text-align:left;padding:0 14px;background:none;border-top:1px solid #c9d6cd;font-weight:500}
+.vai{min-height:62px;padding:0 30px;background:var(--am);color:var(--pt);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:28px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);text-decoration:none;display:flex;align-items:center;justify-content:center}
+.vai:focus-visible{outline-color:var(--pt);outline-offset:-8px}
+.esc{background:var(--pt);color:#fff}.esc:focus-visible{outline-color:#fff}
+.erro{background:#fff;color:#8f2810;padding:10px 14px;font-weight:600}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+#res{background:var(--am);padding-top:58px}
+dl{margin:0}
+#nums div{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--pt);gap:12px;padding:5px 0}
+#nums dt{font-weight:600;font-size:20px}
+#nums dd{margin:0;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:50px;line-height:1}
+#nums .gd dd{font-size:92px;line-height:1}
+#quem{overflow-wrap:anywhere}
+#nums .gd dt{font-size:26px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:right;padding:7px 0 7px 12px;border-bottom:1px solid #9c7c10;font-weight:500;vertical-align:top}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th,td:not(:first-child){white-space:nowrap}
+tr:last-child td{font-weight:600;border:0}
+#img img{width:100%;display:block}
+ul,ol{margin:0;padding:0;list-style:none}
+.it li{padding:12px 0;border-top:1px solid #46574d}
+.it b,.it span{display:block}.it b{font-weight:600;font-size:18px}
+.it i{font-style:normal;color:var(--am);font-weight:600}
+.breve{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1;color:var(--am)}
+ol{counter-reset:n}ol li{counter-increment:n;padding:5px 0 5px 34px;position:relative}
+ol li::before{content:counter(n);position:absolute;left:0;top:0;font:italic 800 28px 'Barlow Condensed',sans-serif}
+footer{padding:22px 18px 34px;font-size:15px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header class="topo claro">
+<nav><a href="./">Voltar pro Buia</a><a href="https://discord.gg/u8CXsJVRjr">Discord</a></nav>
+<h1>Buia<br>Sensi</h1>
+<p>Pesquisa o teu celular e pega a tua sensi. É grátis.</p>
+</header>
+
+<section class="bloco verde d" id="form" aria-label="Montar a sensi">
+<div class="abas" id="abas" role="group" aria-label="Tu joga em quê?"><button type="button" data-m="cel">Celular</button><button type="button" data-m="emu">Emulador</button><button type="button" data-m="mob">Mobilador</button></div>
+
+<div id="f-cel"><label for="modelo">Qual é o teu celular?</label>
+<input id="modelo" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40" placeholder="Ex.: Moto G54, A15, Redmi 13C">
+<div id="lista"></div><p class="nota" id="achou" aria-live="polite"></p></div>
+
+<div id="perguntas" style="display:flex;flex-direction:column;gap:22px"></div>
+
+<div id="f-dpi"><label for="dpi">Qual é o DPI do teu mouse?</label>
+<input id="dpi" type="text" inputmode="numeric" maxlength="5" placeholder="Ex.: 800">
+<p class="nota">Não sabe? Mouse comum costuma ficar perto de 800 ou 1000.</p></div>
+
+<div id="f-med"><h3>Faz esse teste antes</h3>
+<ol class="nota"><li>No treino, marca onde o mouse está na mesa.</li><li>Arrasta pro lado, sem parar, até o boneco dar uma volta inteira.</li><li>Mede com régua quantos centímetros o mouse andou.</li></ol>
+<div class="dois" style="margin-top:12px"><div><label for="vx">X de agora</label><input id="vx" type="text" inputmode="decimal" maxlength="7" placeholder="Ex.: 50"></div><div><label for="vy">Y de agora</label><input id="vy" type="text" inputmode="decimal" maxlength="7" placeholder="Ex.: 50"></div></div>
+<div style="margin-top:14px"><label for="cm">Centímetros da volta</label><input id="cm" type="text" inputmode="decimal" maxlength="5" placeholder="Ex.: 42"></div></div>
+
+<p class="erro" id="erro" role="alert" hidden></p>
+<button type="button" class="vai" id="pegar">Pegar minha sensi</button>
+</section>
+
+<section class="bloco claro e" id="res" tabindex="-1" style="outline:0" hidden>
+<div><h2>Tua sensi</h2><p id="quem" style="font-weight:600;margin-top:10px"></p></div>
+<dl id="nums"></dl>
+<p id="onde"></p>
+<button type="button" class="vai esc" id="fazimg">Fazer imagem pra postar</button>
+<div id="img" hidden><p style="font-weight:600;margin-bottom:8px">Segura o dedo na imagem pra salvar.</p><img alt="Imagem com a tua sensi"><a class="liga" download="minha-sensi-buia.png">Ou baixa por aqui</a></div>
+<div><h3>De onde saiu esse número</h3><div id="conta" style="margin-top:8px"></div></div>
+<div><h3>Testa no treino</h3><p id="teste"></p></div>
+</section>
+
+<section class="bloco preto d"><h2>O que muda a mira</h2><p id="dicat"></p><ul class="it" id="dicas"></ul></section>
+
+<section class="bloco verm e"><div><h2>Sensi Premium</h2><p class="breve" style="margin-top:14px">Em breve</p></div>
+<ul class="it" style="--x:0"><li><b>Sensi e DPI juntos</b><span>A ideia é um app que coloca o DPI pra ti, sem caçar nos menus.</span></li><li><b>Corrige até ficar boa</b><span>Tu joga, diz se ficou boa ou não, e a sensi volta corrigida.</span></li><li><b>Tela em 144 Hz</b><span>Pra quem já tem tela de 144 Hz.</span></li><li><b>Perfil de mobilador</b><span>As teclas e a sensi salvas no mesmo lugar.</span></li></ul>
+<a class="vai" href="https://discord.gg/u8CXsJVRjr">Me avisa no Discord</a></section>
+<footer class="claro">A sensi é um ponto de partida: ajuda, mas não garante capa. Site independente, sem vínculo com a Garena.</footer>
+</main>
+<script>
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)};
+// Faixas publicadas (escala 0 a 200): Geral, Ponto Vermelho, 2x, 4x, AWM, Câmera Livre
+var FAIXA={
+iphone:['iPhone',[170,185],[175,185],[150,170],[130,150],[80,110],[60,80]],
+samsung:['Samsung',[160,180],[170,185],[150,170],[135,155],[90,110],[70,90]],
+xiaomi:['Xiaomi, Redmi e Poco',[165,185],[175,190],[155,175],[140,160],[85,105],[70,90]],
+motorola:['Motorola',[160,170],[165,180],[145,165],[130,150],[90,110],[70,90]],
+realme:['Realme e Tecno',[160,180],[170,185],[150,170],[135,155],[85,105],[65,85]],
+outro:['celular em geral',[160,185],[170,190],[150,175],[130,160],[90,120],[50,80]]};
+// marca | prefixo | modelos por Hz da tela
+var L=[
+['samsung','Galaxy ',60,'A02s,A03,A03s,A04,A04e,A05,A06,A10,A10s,A11,A12,A20,A13,A14,A20s,A21s,A30,A31,A32 5G,A50,A51,A70,A71,S10,Note 10'],
+['samsung','Galaxy ',90,'A04s,A05s,A13 5G,A14 5G,A15,A16,A22,A23,A24,A32,A33,A52,A72,M12'],
+['samsung','Galaxy ',120,'A23 5G,A25,A26,A34,A35,A36,A52 5G,A52s,A53,A54,A55,A56,A73,M53,M54,M55,S20 FE,S21,S21 FE,S22,S22 Ultra,S23,S23 FE,S23 Ultra,S24,S24 FE,S24 Ultra,S25,S25 Ultra'],
+['motorola','Moto ',60,'E7,E13,E20,G8,G8 Power,G9 Play,G10,G14,G31,G42'],
+['motorola','Moto ',90,'E22,G04,G04s,G05,G13,G20,G22,G23,G24,G30,G32,G52'],
+['motorola','Moto ',120,'G34,G35,G53,G54,G55,G60,G62,G73,G75,G82,G84,G85'],
+['motorola','Motorola ',120,'Edge 20,Edge 30,Edge 30 Neo,Edge 40,Edge 40 Neo,Edge 50,Edge 50 Fusion,Edge 60,Edge 60 Fusion'],
+['xiaomi','Redmi ',60,'9,9A,9C,9T,10A,10C,12C,A1,A2,Note 8,Note 9,Note 10,Note 10S'],
+['xiaomi','Redmi ',90,'10,12,13,13C,A3,Note 11,Note 11S,Note 12S'],
+['xiaomi','Redmi ',120,'13 5G,14C,A5,Note 10 Pro,Note 11 Pro,Note 12,Note 12 Pro,Note 13,Note 13 Pro,Note 14,Note 14 Pro'],
+['xiaomi','Poco ',60,'M3,M5s'],['xiaomi','Poco ',90,'C65,M4 Pro,M5'],
+['xiaomi','Poco ',120,'C75,F3,F4,F5,F6,F7,M6 Pro,X3,X3 NFC,X3 Pro,X4 Pro,X5,X5 Pro,X6,X6 Pro,X7,X7 Pro,X8 Pro'],
+['iphone','iPhone ',60,'7,8,8 Plus,X,XR,XS,XS Max,SE,11,11 Pro,11 Pro Max,12,12 mini,12 Pro,12 Pro Max,13,13 mini,14,14 Plus,15,15 Plus,16,16 Plus,16e'],
+['iphone','iPhone ',120,'13 Pro,13 Pro Max,14 Pro,14 Pro Max,15 Pro,15 Pro Max,16 Pro,16 Pro Max,17,17 Pro,17 Pro Max'],
+['realme','Realme ',60,'C11,C21,C25,C30,C35'],['realme','Realme ',90,'C51,C53,C55,C61,C67'],
+['realme','Realme ',120,'C67 5G'],['realme','Tecno ',90,'Spark 10,Spark 20'],['realme','Tecno ',120,'Pova 5'],
+['outro','Infinix ',90,'Hot 30,Smart 8'],['outro','Infinix ',120,'Note 30']];
+var MOD=[];L.forEach(function(g){g[3].split(',').forEach(function(m){MOD.push({b:g[0],n:g[1]+m,h:g[2]})})});
+var Q={
+hz:['Quantos Hz tem a tua tela?',[['60','60'],['90','90'],['120','120 ou mais'],['x','Não sei']]],
+gosto:['Gosta de que sensi?',[['b','Baixa'],['m','Média'],['a','Alta']]],
+jogo:['Como tu joga?',[['p','De perto'],['t','De tudo'],['l','De longe']]],
+pra:['É mais pra quê?',[['s','Sala'],['r','Ranqueada'],['d','Os dois']]],
+emul:['Qual emulador?',[['bs','BlueStacks'],['msi','MSI'],['o','Outro']]],
+erra:['O que a tua mira faz de errado?',[['p','Passa'],['n','Não chega'],['t','Treme'],['x','Não sei']]]};
+var USA={cel:['hz','gosto','jogo','pra','erra'],emu:['emul','gosto','erra'],mob:['gosto','erra']};
+var S={m:'cel',hz:'x',gosto:'m',jogo:'t',pra:'d',emul:'bs',erra:'x'};
+var DIC={
+cel:['No celular, é isso que conta e isso que não conta.',[
+['Sensi dentro do jogo','Funciona','Geral, Ponto Vermelho, 2x, 4x, AWM e Câmera Livre, que tem gente que chama de Olhadinha. Começa por aqui.'],
+['Tela em 90 ou 120 Hz','Funciona','Se a tua tela tem, liga nas configurações de tela. O movimento fica mais liso.'],
+['DPI do celular','Depende','Muda de aparelho pra aparelho. Se for testar, anota o valor antigo antes.'],
+['Escala de animação','Não muda a mira','Só deixa os menus mais rápidos.'],
+['Velocidade do ponteiro','Não muda a mira','Vale pra mouse, não pro dedo.']]],
+emu:['No emulador, a mira vem do mouse.',[
+['X e Y do emulador','Funciona','X é pros lados, Y é pra cima. Fica nos controles do jogo.'],
+['DPI do mouse','Funciona','Escolhe um valor e não troca mais. Ajusta o resto no X e Y.'],
+['Precisão do ponteiro do Windows','Melhor desligar','Ela muda a velocidade conforme a puxada.'],
+['FPS do emulador','Depende','Só sobe se o PC segurar. FPS caindo estraga a mira.']]],
+mob:['No mobilador, a mira vem do mouse e do mapeador.',[
+['X e Y do mapeador','Funciona','Ajusta os dois separados, se o teu aplicativo tiver.'],
+['DPI do mouse','Funciona','Escolhe um valor e não troca mais.'],
+['Velocidade do ponteiro','Depende','Pode valer aqui, porque tem mouse. Muda de aplicativo pra aplicativo.'],
+['Mouse com fio','Funciona','Bluetooth costuma ter mais atraso.']]]};
+
+function el(t,x,c){var e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function pal(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\b(sansung|sansumg|samsumg|sansug)/g,'samsung').replace(/\b(xiomi|xaomi|xiaome|xiome|shaomi)/g,'xiaomi').replace(/\b(redimi|redme|redmy)/g,'redmi').replace(/\b(ifone|iphon|aifone|iphones)\b/g,'iphone').replace(/\bmotorolla/g,'motorola').replace(/\b(galaxy|moto|motorola|samsung|xiaomi|redmi|poco|iphone|realme|tecno|infinix|note)(?=\d|[a-gmsx]\d)/g,'$1 ').split(/[^a-z0-9]+/).filter(Boolean)}
+function limpa(s){return pal(s).join('')}
+function marca(s){var k=' '+pal(s).join(' ')+' ';
+if(/ (iphone|apple) /.test(k))return'iphone';if(/ (samsung|galaxy) /.test(k))return'samsung';
+if(/ (xiaomi|redmi|poco|mi) /.test(k))return'xiaomi';if(/ (moto|motorola) |^ edge /.test(k))return'motorola';
+if(/ (realme|tecno|spark|pova) /.test(k))return'realme';return'outro'}
+var MARCAS=['samsung','galaxy','motorola','moto','xiaomi','redmi','poco','iphone','apple','realme','tecno','infinix'];
+var EXTRA={samsung:['samsung','galaxy'],motorola:['motorola','moto'],xiaomi:['xiaomi'],iphone:['iphone','apple'],realme:[],outro:[]};
+MOD.forEach(function(m){var p=pal(m.n);m.c=p.filter(function(x){return MARCAS.indexOf(x)<0}).join('');m.p=p.concat(EXTRA[m.b])});
+function sem5(p){return p.filter(function(x){return x!=='5g'&&x!=='4g'})}
+function acha(p){return MOD.filter(function(m){return p.every(function(q){return m.p.some(function(x){return x.indexOf(q)===0})||(q.length>2&&m.c.indexOf(q)===0)})})}
+function igual(p){var c=p.filter(function(x){return MARCAS.indexOf(x)<0}).join(''),t=p.filter(function(x){return MARCAS.indexOf(x)>=0});
+if(!c||(c.length<3&&!t.length))return[];return MOD.filter(function(m){return m.c===c&&t.every(function(x){return m.p.indexOf(x)>=0})})}
+function exato(s){var p=pal(s),r=igual(p);if(!r.length)r=igual(sem5(p));return r.length===1?r[0]:null}
+function busca(s){var p=pal(s);if(!p.length)return[];var r=acha(p);if(!r.length&&sem5(p).length)r=acha(sem5(p));
+return r.sort(function(a,b){return a.c.length-b.c.length||(a.n<b.n?-1:1)})}
+function escolha(s){var e=exato(s);if(e)return{e:e,b:e.b};var r=busca(s);if(r.length===1)return{e:r[0],b:r[0].b};
+if(r.length&&r.every(function(m){return m.b===r[0].b}))return{b:r[0].b};
+return r.length?null:{b:marca(s)}}
+
+function pergunta(k){var f=el('fieldset');f.appendChild(el('legend',Q[k][0]));var d=el('div',null,'ops');
+Q[k][1].forEach(function(o){var b=el('button',o[1]);b.type='button';b.setAttribute('aria-pressed',String(S[k]===o[0]));
+b.onclick=function(){S[k]=o[0];if(k==='hz')S.auto=false;Array.prototype.forEach.call(d.children,function(c){c.setAttribute('aria-pressed',String(c===b))});if(k==='emul')campos();velho()};d.appendChild(b)});
+f.appendChild(d);return f}
+function medir(){return S.m==='mob'||(S.m==='emu'&&S.emul==='o')}
+function campos(){$('f-cel').hidden=S.m!=='cel';$('f-dpi').hidden=S.m!=='emu'||medir();$('f-med').hidden=!medir()}
+function tela(){
+Array.prototype.forEach.call($('abas').children,function(b){b.setAttribute('aria-pressed',String(b.dataset.m===S.m))});
+$('perguntas').replaceChildren.apply($('perguntas'),USA[S.m].map(pergunta));campos();
+$('dicat').textContent=DIC[S.m][0];
+$('dicas').replaceChildren.apply($('dicas'),DIC[S.m][1].map(function(x){var l=el('li');l.appendChild(el('b',x[0]));l.appendChild(el('i',x[1]));l.appendChild(el('span',x[2]));return l}));
+}
+function velho(){$('res').hidden=true;$('erro').hidden=true;$('img').hidden=true}
+function modelo(m){$('modelo').value=m.n;$('lista').replaceChildren();aplica(m)}
+function aplica(m){S.auto=true;S.hz=String(m.h);tela();$('achou').textContent='Achei. A tela dele costuma ser de '+m.h+' Hz'+(m.h===120?' ou mais':'')+'. Se a tua for diferente, troca embaixo.'}
+$('modelo').addEventListener('input',function(){velho();var v=this.value,r=busca(v),e=exato(v);
+if(S.auto){S.auto=false;S.hz='x';tela()}
+if(e)aplica(e);else $('achou').textContent=limpa(v).length>1&&!r.length?(marca(v)==='outro'?'Esse eu não tenho na lista. Vou usar a faixa geral.':'Esse eu não tenho na lista. Vou usar a faixa da marca.'):'';
+if(e&&r.length===1)r=[];r=r.slice(0,6);
+$('lista').replaceChildren.apply($('lista'),r.map(function(m){var b=el('button',m.n);b.type='button';b.onclick=function(){velho();modelo(m)};return b}))});
+['dpi','vx','vy','cm'].forEach(function(i){$(i).addEventListener('input',velho)});
+$('abas').addEventListener('click',function(e){var m=e.target.dataset.m;if(m){S.m=m;velho();tela()}});
+
+function num(i){var v=$(i).value.trim().replace(',','.');return/^\d*\.?\d+$/.test(v)?parseFloat(v):NaN}
+function erro(t,i){$('erro').textContent=t;$('erro').hidden=false;if(i)$(i).focus();return null}
+function sinal(n){return n>0?'+'+n:n<0?'\u2212'+(-n):'0'}
+function nome(k){return Q[k][1].filter(function(o){return o[0]===S[k]})[0][1].toLowerCase()}
+
+function celular(){
+var v=$('modelo').value.trim();if(limpa(v).length<2)return erro('Escreve o modelo do teu celular primeiro.','modelo');
+var z=escolha(v);if(!z)return erro('Tem mais de um celular com esse nome. Toca no teu na lista.','modelo');if(z.e&&!exato(v)){modelo(z.e);v=z.e.n}
+var e=z.e,b=z.b,F=FAIXA[b],n=F.slice(1).map(function(r){return Math.round((r[0]+r[1])/2)}),R=[['Meio da faixa de '+F[0],n[0],n[1]]];
+function soma(t,a){n=n.map(function(x,i){return x+a[i]});if(a[0]||a[1])R.push([t,sinal(a[0]),sinal(a[1])])}
+if(S.gosto==='b')soma('Tu gosta de sensi baixa',[-20,-20,-20,-20,-15,-10]);
+if(S.gosto==='a')soma('Tu gosta de sensi alta',[12,12,12,12,8,10]);
+if(S.hz==='60')soma('Tela de 60 Hz pede Geral mais alta',[5,0,0,0,0,0]);
+if(S.hz==='90'||S.hz==='120')soma('Tela rápida pede Geral mais baixa',[-5,0,0,0,0,0]);
+if(S.jogo==='p')soma('Joga de perto: Ponto mais solto',[0,4,0,0,0,0]);
+if(S.jogo==='l')soma('Joga de longe',[0,0,-4,-8,-8,0]);
+if(S.pra==='s')soma('Sala: briga curta, giro rápido',[4,4,0,0,0,0]);
+if(S.pra==='r')soma('Ranqueada: tem mais tiro de longe',[-3,0,-3,-5,-5,0]);
+if(S.erra==='p')soma('Tua mira passa',[-5,-5,-5,-5,-5,0]);
+if(S.erra==='n')soma('Tua mira não chega',[5,5,5,5,5,0]);
+if(S.erra==='t')soma('Tua mira treme',[-4,-3,-3,-3,-3,0]);
+var antes=n;n=n.map(function(x){return Math.max(0,Math.min(200,x))});if(antes[0]>200||antes[1]>200)R.push(['O jogo só vai até 200',sinal(n[0]-antes[0]),sinal(n[1]-antes[1])]);R.push(['Deu',n[0],n[1]]);
+return{quem:(e?e.n:v)+', sensi '+nome('gosto'),nums:[['Geral',n[0]],['Ponto Vermelho',n[1]],['Mira 2x',n[2]],['Mira 4x',n[3]],['Mira AWM',n[4]],['Câmera Livre',n[5]]],
+onde:'No Free Fire, abre Configurações, depois Sensibilidade, e copia os números.',tab:[['','Geral','Ponto'],R],
+nota:'A faixa de cada marca vem do guia do Free Fire Mania. Os ajustes por cima são do Buia. Jogar de longe mexe só na 2x, 4x e AWM. Nada é sorteado: mesma resposta, mesmo número.',
+teste:'Passou da cabeça? Baixa 5 no Ponto Vermelho. '+(n[1]<200?'Parou no peito? Sobe 5. ':'')+'Muda uma coisa por vez.'}}
+
+var FG={b:.8,m:1,a:1.25},FE={p:.93,n:1.07,t:.95,x:1};
+function arr(x){return x>=20?String(Math.round(x)):x.toFixed(x<.1?4:2).replace('.',',')}
+function fat(x){return String(+x.toFixed(3)).replace('.',',')}
+function emulador(){
+var d=num('dpi');if(/^\s*\d[.,]\d{3}\s*$/.test($('dpi').value))d=+$('dpi').value.replace(/\D/g,'');if(!(d>=100&&d<=6400))return erro('Coloca o DPI do mouse, de 100 a 6400.','dpi');
+var g=FG[S.gosto],k=800/d,x=k*g*(S.erra==='t'?.95:1),y=1.7*k*g*FE[S.erra],R=[['Base do guia do BlueStacks','1,00','1,70']];
+if(d!==800)R.push(['Teu mouse é '+d+' DPI, a conta parte de 800','× '+fat(k),'× '+fat(k)]);
+if(g!==1)R.push(['Tu gosta de sensi '+nome('gosto'),'× '+fat(g),'× '+fat(g)]);
+if(S.erra!=='x')R.push([{p:'Tua mira passa',n:'Tua mira não chega',t:'Tua mira treme'}[S.erra],S.erra==='t'?'× 0,95':'igual','× '+fat(FE[S.erra])]);
+R.push(['Deu',arr(x),arr(y)]);
+return{quem:(S.emul==='msi'?'MSI App Player':'BlueStacks')+', mouse em '+d+' DPI',nums:[['X do mouse',arr(x)],['Y do mouse',arr(y)],['Geral',5],['Ponto Vermelho',63],['Mira 2x',111],['Mira 4x',86],['Mira AWM',15],['Câmera Livre',0]],
+onde:'X e Y ficam no editor de controles do emulador, na parte de mirar e atirar. O resto é na Sensibilidade do jogo. Deixa a tela em 1920 x 1080 e 240 DPI.',tab:[['','X','Y'],R],
+nota:'A base é a sensi de um jogador que o BlueStacks publicou como exemplo. O guia não diz o DPI do mouse, então a conta parte de 800.',
+teste:'Passou da cabeça? Baixa um pouco o Y. Não chegou? Sobe o Y. Deixa o X quieto enquanto isso.'}}
+
+function mouse(){
+var x=num('vx'),y=num('vy'),c=num('cm');
+if(!(x>0))return erro('Coloca o X que está agora.','vx');if(!(y>0))return erro('Coloca o Y que está agora.','vy');
+if(!(c>=3&&c<=300))return erro('Coloca quantos centímetros deu a volta, de 3 a 300.','cm');
+var a={b:45,m:35,a:25}[S.gosto],k=c/a,X=x*k*(S.erra==='t'?.95:1),Y=y*k*FE[S.erra];
+var R=[['Tu tem agora',arr(x),arr(y)],['Volta de '+String(c).replace('.',',')+' cm pra '+a+' cm','× '+fat(k),'× '+fat(k)]];
+if(S.erra!=='x')R.push([{p:'Tua mira passa',n:'Tua mira não chega',t:'Tua mira treme'}[S.erra],S.erra==='t'?'× 0,95':'igual','× '+fat(FE[S.erra])]);
+R.push(['Deu',arr(X),arr(Y)]);
+return{quem:(S.m==='mob'?'Mobilador':'Emulador')+', sensi '+nome('gosto')+', volta em '+a+' cm',nums:[['X',arr(X)],['Y',arr(Y)]],
+onde:'Coloca no '+(S.m==='mob'?'mapeador':'emulador')+' e não mexe na sensi do jogo nem no DPI do mouse, senão a conta muda.',tab:[['','X','Y'],R],
+nota:'Cada aplicativo tem uma escala diferente. Por isso a conta usa a tua medida, e não um número copiado de outro.',
+teste:'Mede a volta de novo. Se não deu perto de '+a+' cm, coloca os números novos aqui e repete.'}}
+
+var atual;
+$('pegar').onclick=function(){velho();var r=S.m==='cel'?celular():medir()?mouse():emulador();if(!r)return;atual=r;
+$('quem').textContent=r.quem;
+$('nums').replaceChildren.apply($('nums'),r.nums.map(function(n,i){var d=el('div',null,i===0||(S.m!=='cel'&&i===1)?'gd':'');d.appendChild(el('dt',n[0]));d.appendChild(el('dd',n[1]));return d}));
+$('onde').textContent=r.onde;$('teste').textContent=r.teste;
+var t=el('table'),h=el('tr');r.tab[0].forEach(function(x){h.appendChild(el('th',x))});t.appendChild(h);
+r.tab[1].forEach(function(l){var tr=el('tr');l.forEach(function(x){tr.appendChild(el('td',x))});t.appendChild(tr)});
+$('conta').replaceChildren(t,el('p',r.nota,'nota'));
+$('res').hidden=false;$('res').focus({preventScroll:true});$('res').scrollIntoView()};
+
+$('fazimg').onclick=function(){var r=atual,P=document.fonts?Promise.all([document.fonts.load("italic 800 90px 'Barlow Condensed'"),document.fonts.load('600 40px Barlow')]).catch(function(){}):Promise.resolve();
+Promise.race([P,new Promise(function(k){setTimeout(k,1500)})]).then(function(){if(r!==atual||$('res').hidden)return;var N=r.nums.length,W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;var g=c.getContext('2d');
+var B="'Barlow Condensed',Impact,sans-serif";
+g.fillStyle='#ffd23f';g.fillRect(0,0,W,H);g.fillStyle='#0e5a33';g.beginPath();g.moveTo(0,330);g.lineTo(W,250);g.lineTo(W,H-150);g.lineTo(0,H-90);g.fill();
+g.fillStyle='#14201a';g.font='italic 800 190px '+B;g.fillText('BUIA SENSI',50,190,980);
+var f=42,q=r.quem;g.font='600 '+f+'px Barlow,sans-serif';while(g.measureText(q).width>980&&f>34){f-=2;g.font='600 '+f+'px Barlow,sans-serif'}while(g.measureText(q).width>980)q=q.replace(/…$/,'').slice(0,-1)+'…';g.fillText(q,54,250,972);
+var y0=370,p=(H-190-y0)/N,fs=Math.min(130,p*.95);
+r.nums.forEach(function(n,i){var y=y0+p*(i+.5);g.textBaseline='middle';g.fillStyle='#fff';g.textAlign='left';g.font='600 '+Math.min(52,p*.5)+'px Barlow,sans-serif';g.fillText(n[0],54,y);
+g.fillStyle='#ffd23f';g.textAlign='right';g.font='italic 800 '+fs+'px '+B;g.fillText(String(n[1]),1026,y)});
+g.textBaseline='alphabetic';g.textAlign='left';g.fillStyle='#14201a';g.font='600 42px Barlow,sans-serif';g.fillText('Pega a tua em is.gd/buiaff',54,H-28);
+var u=c.toDataURL('image/png'),b=$('img');b.querySelector('img').src=u;b.querySelector('a').href=u;b.hidden=false;b.scrollIntoView({block:'nearest'})})};
+tela();
+})();
+</script>
+</body>
+</html>
