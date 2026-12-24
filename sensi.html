@@ -60,6 +60,8 @@ dl{margin:0}
 #nums dt{font-weight:600;font-size:20px}
 #nums dd{margin:0;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:50px;line-height:1}
 #nums .gd dd{font-size:92px;line-height:1}
+#dpn div{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--pt);padding:5px 0}
+#dpn dt{font-weight:600;font-size:20px}#dpn dd{margin:0;font:italic 800 50px/1 'Barlow Condensed',sans-serif}#dpt{margin-top:10px}
 #quem{overflow-wrap:anywhere}
 #nums .gd dt{font-size:26px}
 table{border-collapse:collapse;width:100%}
@@ -122,6 +124,7 @@ footer{padding:22px 18px 34px;font-size:15px}
 <div class="ops" id="ajo"><button type="button" data-r="n">Não chegou</button><button type="button" data-r="ok">Ficou boa</button><button type="button" data-r="p">Passou</button></div>
 <button type="button" class="vai" id="ajx" hidden></button>
 <button type="button" class="liga" id="ajz">Começar o ajuste de novo</button></div>
+<div id="dpc" hidden><h3>DPI do teu celular</h3><dl id="dpn"></dl><p id="dpt"></p></div>
 <button type="button" class="vai esc" id="fazimg">Fazer imagem pra postar</button>
 <div id="img" hidden><p style="font-weight:600;margin-bottom:8px">Segura o dedo na imagem pra salvar.</p><img alt="Imagem com a tua sensi"><a class="liga" download="minha-sensi-buia.png">Ou baixa por aqui</a></div>
 <div><h3>De onde saiu esse número</h3><div id="conta" style="margin-top:8px"></div></div>
@@ -131,7 +134,7 @@ footer{padding:22px 18px 34px;font-size:15px}
 <section class="bloco preto d"><h2>O que muda a mira</h2><p id="dicat"></p><ul class="it" id="dicas"></ul></section>
 
 <section class="bloco verm e"><div><h2>Sensi Premium</h2><p class="breve" style="margin-top:14px">Em breve</p></div>
-<ul class="it" style="--x:0"><li><b>Sensi e DPI juntos</b><span>A ideia é um app que coloca o DPI pra ti, sem caçar nos menus.</span></li><li><b>Corrige até ficar boa</b><span>Tu joga, diz se ficou boa ou não, e a sensi volta corrigida.</span></li><li><b>Tela em 144 Hz</b><span>Pra quem já tem tela de 144 Hz.</span></li><li><b>Perfil de mobilador</b><span>As teclas e a sensi salvas no mesmo lugar.</span></li></ul>
+<ul class="it" style="--x:0"><li><b>Tela em 144 Hz</b><span>Pra quem já tem tela de 144 Hz.</span></li><li><b>Perfil de mobilador</b><span>As teclas e a sensi salvas no mesmo lugar.</span></li></ul>
 <a class="vai" href="https://discord.gg/u8CXsJVRjr">Me avisa no Discord</a></section>
 <footer class="claro">A sensi é um ponto de partida: ajuda, mas não garante capa. Site independente, sem vínculo com a Garena.</footer>
 </main>
@@ -263,7 +266,7 @@ if(S.erra==='p')soma('Tua mira passa',[-5,-5,-5,-5,-5,0]);
 if(S.erra==='n')soma('Tua mira não chega',[5,5,5,5,5,0]);
 if(S.erra==='t')soma('Tua mira treme',[-4,-3,-3,-3,-3,0]);
 var antes=n;n=n.map(function(x){return Math.max(0,Math.min(200,x))});if(antes[0]>200||antes[1]>200)R.push(['O jogo só vai até 200',sinal(n[0]-antes[0]),sinal(n[1]-antes[1])]);R.push(['Deu',n[0],n[1]]);
-return{chave:[limpa(v),S.gosto,S.jogo,S.pra,S.hz,S.erra].join('|'),quem:(e?e.n:v)+', sensi '+nome('gosto'),nums:[['Geral',n[0]],['Ponto Vermelho',n[1]],['Mira 2x',n[2]],['Mira 4x',n[3]],['Mira AWM',n[4]],['Câmera Livre',n[5]]],
+return{b:b,chave:[limpa(v),S.gosto,S.jogo,S.pra,S.hz,S.erra].join('|'),quem:(e?e.n:v)+', sensi '+nome('gosto'),nums:[['Geral',n[0]],['Ponto Vermelho',n[1]],['Mira 2x',n[2]],['Mira 4x',n[3]],['Mira AWM',n[4]],['Câmera Livre',n[5]]],
 onde:'No Free Fire, abre Configurações, depois Sensibilidade, e copia os números.',tab:[['','Geral','Ponto'],R],
 nota:'Esse é só o começo, e celular da mesma marca começa parecido. A faixa de cada marca vem do guia do Free Fire Mania. Os ajustes por cima são do Buia. Jogar de longe mexe só na 2x, 4x e AWM. Nada é sorteado: mesma resposta, mesmo número.',
 teste:'Passou da cabeça? Baixa 5 no Ponto Vermelho. '+(n[1]<200?'Parou no peito? Sobe 5. ':'')+'Muda uma coisa por vez.'}}
@@ -321,6 +324,13 @@ $('ajo').onclick=function(e){var q=e.target.dataset.r;if(!q)return;var m=respond
 $('ajx').onclick=function(){A.i++;A.lo=-1;A.hi=201;A.ok=0;guarda();mostraAj('')};
 $('ajz').onclick=function(){A=novoAj({chave:atual.chave,nums:atual.ini.map(function(v){return[0,v]})});guarda();mostraAj('')};
 
+// DPI: o navegador do Android informa a largura minima (dp) que o celular usa agora
+function dpi(b){var L=Math.round(Math.min(screen.width,screen.height)),n=[],t;
+if(b==='iphone')t='iPhone não deixa mudar o DPI. A tua sensi é só a de dentro do jogo.';
+else if(!/Android/i.test(navigator.userAgent)||L<300||L>600)t='Abre este site no celular que tu joga, pelo navegador normal, que eu mostro o DPI dele.';
+else{n=[['Agora',L],['Pra testar',Math.round(L*1.1)]];t='O "Agora" é o DPI deste celular que tu tá usando. Só testa o outro se a mira não chegar nem com a sensi em 200, porque o efeito muda de aparelho pra aparelho. Fica em Opções do desenvolvedor, Largura mínima. Se essas opções não aparecem, toca 7 vezes no número da versão, em Sobre o telefone. Anota o valor de agora pra poder voltar, e refaz o ajuste depois de mudar.'}
+$('dpn').replaceChildren.apply($('dpn'),n.map(function(x){var d=el('div');d.appendChild(el('dt',x[0]));d.appendChild(el('dd',x[1]));return d}));$('dpt').textContent=t}
+
 var atual;
 $('pegar').onclick=function(){velho();var r=S.m==='cel'?celular():medir()?mouse():emulador();if(!r)return;atual=r;
 $('quem').textContent=r.quem;
@@ -329,7 +339,7 @@ $('onde').textContent=r.onde;$('teste').textContent=r.teste;
 var t=el('table'),h=el('tr');r.tab[0].forEach(function(x){h.appendChild(el('th',x))});t.appendChild(h);
 r.tab[1].forEach(function(l){var tr=el('tr');l.forEach(function(x){tr.appendChild(el('td',x))});t.appendChild(tr)});
 $('conta').replaceChildren(t,el('p',r.nota,'nota'));
-$('aj').hidden=S.m!=='cel';$('tit').textContent='Tua sensi';if(S.m==='cel'){r.base=r.quem;r.ini=r.nums.map(function(n){return n[1]});abreAj(r)}
+$('aj').hidden=$('dpc').hidden=S.m!=='cel';if(S.m==='cel')dpi(r.b);$('tit').textContent='Tua sensi';if(S.m==='cel'){r.base=r.quem;r.ini=r.nums.map(function(n){return n[1]});abreAj(r)}
 $('res').hidden=false;$('res').focus({preventScroll:true});$('res').scrollIntoView()};
 
 $('fazimg').onclick=function(){var r=atual,P=document.fonts?Promise.all([document.fonts.load("italic 800 90px 'Barlow Condensed'"),document.fonts.load('600 40px Barlow')]).catch(function(){}):Promise.resolve();
