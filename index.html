@@ -2,178 +2,50 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Buia: aplicativos para Android</title>
-<meta name="description" content="Baixe o Buia FPS e veja o FPS real do seu jogo no Android.">
-<meta property="og:title" content="Buia: aplicativos para Android">
-<meta property="og:description" content="Baixe o Buia FPS e veja o FPS real do seu jogo no Android.">
-<meta name="theme-color" content="#0E0D12">
+<title>Buia: tudo pro teu Free Fire</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@600;700&display=swap">
+<meta name="description" content="Baixa o Buia FPS. Sensi, campeonato e achar squad vêm aí.">
+<meta property="og:title" content="Buia: tudo pro teu Free Fire">
+<meta property="og:description" content="Baixa o Buia FPS. Sensi, campeonato e achar squad vêm aí.">
+<meta name="theme-color" content="#ffd23f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:dark}
-body{margin:0;background:#0E0D12;overflow-x:clip}
-section{scroll-margin-top:12px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #E3CCFF;outline-offset:3px}
-.baixar:hover,.cheio:hover{filter:brightness(1.15)}
-details{border-bottom:1px solid #423C52}
-summary{min-height:60px;box-sizing:border-box;padding:14px 0;font:600 20px/1.3 Barlow,sans-serif;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;color:#C084FC;font-size:28px;line-height:1}
-details[open] summary::after{content:"\2212"}
-details p{margin:0;padding:0 0 20px;color:#C9C3D4;max-width:38em}
-dialog{width:calc(100% - 40px);max-width:460px;box-sizing:border-box;padding:28px 24px;border:0;border-radius:18px;background:#262330;color:#F5F3F7;font:18px/1.5 Barlow,system-ui,sans-serif}
-dialog::backdrop{background:rgba(6,5,10,.78)}
-dialog h2{margin:0 0 16px;font:700 28px/1.15 'Chakra Petch',sans-serif}
-dialog p{margin:0 0 16px}
-.cheio{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:10px;background:#7C3AED;color:#fff;font-weight:600;font-size:19px;text-decoration:none}
-.leve{width:100%;min-height:48px;margin-top:10px;border:0;background:transparent;color:#D8D2E3;font:600 18px Barlow,sans-serif;cursor:pointer}
+:root{--u:calc(min(100vw, 520px) / 390)}
+body{margin:0;background:#ffd23f;overflow-x:clip}
+a:hover{filter:brightness(1.08)}
+a:focus-visible{outline:4px solid #fff;outline-offset:-10px}
 </style>
 </head>
 <body>
-<div style="width: 100%; background: #0E0D12; color: #F5F3F7; font-family: Barlow, system-ui, sans-serif; font-size: 18px; line-height: 1.5">
+<main style="margin: 0 auto; position: relative; width: calc(390 * var(--u)); height: calc(1464 * var(--u)); overflow: hidden; background: #ffd23f; color: #14201a; font-family: 'Barlow', sans-serif; font-size: calc(16 * var(--u)); line-height: 1.35">
+<h1 style="position: absolute; left: calc(12 * var(--u)); top: calc(4 * var(--u)); margin: 0; font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: calc(205 * var(--u)); line-height: calc(144 * var(--u)); letter-spacing: calc(-2 * var(--u)); white-space: nowrap">BUIA</h1>
+<div style="position: absolute; left: calc(18 * var(--u)); top: calc(168 * var(--u)); font-weight: 600; font-size: calc(17 * var(--u)); white-space: nowrap">Tudo pro teu Free Fire. Escolhe onde entrar.</div>
 
-<header style="max-width: 1120px; margin: 0 auto; padding: 16px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px">
-<div style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.04em">BUIA</div>
-<nav style="display: flex; flex-wrap: wrap; gap: 0 24px">
-<a href="#apps" style="color: #D8D2E3; text-decoration: none; padding: 10px 0">Aplicativos</a>
-<a href="#instalar" style="color: #D8D2E3; text-decoration: none; padding: 10px 0">Como instalar</a>
-<a href="#duvidas" style="color: #D8D2E3; text-decoration: none; padding: 10px 0">Dúvidas</a>
-</nav>
-</header>
-
-<section style="max-width: 1120px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 56px">
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<h1 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: clamp(38px, 5vw, 58px); line-height: 1.06; text-wrap: balance">Veja o FPS real do seu jogo</h1>
-<p style="margin: 0; font-size: 20px; color: #C9C3D4; max-width: 34em">O Buia FPS mostra a contagem na tela enquanto você joga no Android.</p>
-<a class="baixar" href="Buia-FPS.apk" download="Buia-FPS.apk" style="display: flex; align-items: center; justify-content: center; text-decoration: none; min-height: 54px; padding: 0 28px; border: 0; border-radius: 10px; background: #7C3AED; color: #FFFFFF; font: 600 19px Barlow, sans-serif; cursor: pointer">Baixar Buia FPS</a>
+<div style="position: absolute; left: 0; top: calc(200 * var(--u)); width: calc(390 * var(--u)); height: calc(301 * var(--u)); clip-path: polygon(0 calc(40 * var(--u)), 100% 0, 100% calc(301 * var(--u)), 0 calc(261 * var(--u))); background: #0e5a33; color: #ffffff">
+<svg aria-hidden="true" viewBox="0 0 390 301" style="position: absolute; left: 0; top: 0; width: calc(390 * var(--u)); height: calc(301 * var(--u))"><path d="M390 0V301H150L262 0Z" fill="#0a4326"/><path d="M196 301L216 226L268 194H334L390 222V301Z" fill="#ff7a3d"/><path d="M196 301L216 226L268 194L284 232L262 301Z" fill="#d95c22"/><path d="M274 160H328L334 200L300 226L268 200Z" fill="#d99a6c"/><path d="M250 74L300 56L346 72L344 124L328 164L300 184L268 166L252 122Z" fill="#ffc79a"/><path d="M322 62L346 72L344 124L328 164L300 184L316 124Z" fill="#e8a878"/><path d="M240 92L250 44L298 26L350 42L358 96L340 80L306 88L286 76L256 96Z" fill="#14201a"/><path d="M264 104L290 112L288 119L266 114ZM310 112L336 103L334 113L312 119Z" fill="#14201a"/><path d="M251 124L300 136L344 122L328 164L300 184L268 166Z" fill="#14201a"/><path d="M300 136L344 122L328 164L300 184Z" fill="#2c3f35"/><g fill="none" stroke="#ffffff" stroke-width="6"><path d="M228 64V34H258M342 34H372V64M372 158V188H342M258 188H228V158"/><path d="M300 12V46M300 176V208M206 111H240M360 111H390"/></g></svg>
+<div style="position: absolute; left: calc(18 * var(--u)); top: calc(60 * var(--u)); width: calc(178 * var(--u)); display: flex; flex-direction: column; align-items: flex-start; gap: calc(6 * var(--u))"><span style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: calc(62 * var(--u)); line-height: calc(50 * var(--u)); text-transform: uppercase">Buia sensi</span><span>Pega a sensi certa pro teu celular</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u)); color: #ffd23f">Em breve</span></div>
 </div>
-<div style="flex: 1 1 340px; min-width: 0">
-<svg viewBox="0 0 640 330" style="display: block; width: 100%; height: auto" role="img" aria-label="Celular deitado com um jogo aberto, o contador de FPS no canto da tela">
-<defs><clipPath id="tela"><rect x="22" y="22" width="596" height="286" rx="24"></rect></clipPath></defs>
-<rect x="6" y="6" width="628" height="318" rx="38" fill="#2F2A3D"></rect>
-<g clip-path="url(#tela)">
-<rect x="22" y="22" width="596" height="286" fill="#3B2373"></rect>
-<circle cx="430" cy="128" r="52" fill="#FDBA4D"></circle>
-<path d="M22 190 L120 112 L196 172 L286 92 L392 180 L470 132 L618 200 V308 H22 Z" fill="#2B1857"></path>
-<path d="M22 214 Q180 176 330 212 T618 204 V308 H22 Z" fill="#1D103D"></path>
-<path d="M250 210 h44 v-34 l22 -18 l22 18 v34 h20 v14 H250 Z" fill="#140A2C"></path>
-<rect x="309" y="184" width="14" height="16" fill="#FDBA4D"></rect>
-<rect x="44" y="44" width="190" height="72" rx="16" fill="#0E0D12" fill-opacity="0.85"></rect>
-<text x="139" y="94" font-family="Chakra Petch, sans-serif" font-weight="700" font-size="40" fill="#4ADE80" text-anchor="middle">60 FPS</text>
-</g>
-</svg>
+
+<div style="position: absolute; left: 0; top: calc(460 * var(--u)); width: calc(390 * var(--u)); height: calc(291 * var(--u)); clip-path: polygon(0 0, 100% calc(40 * var(--u)), 100% calc(251 * var(--u)), 0 calc(291 * var(--u))); background: #14201a; color: #ffffff">
+<svg aria-hidden="true" viewBox="0 0 390 291" style="position: absolute; left: 0; top: 0; width: calc(390 * var(--u)); height: calc(291 * var(--u))"><path d="M0 0H170L78 291H0Z" fill="#22332a"/><path d="M50 76H14L22 128L64 150M150 76H186L178 128L136 150" fill="none" stroke="#d99a12" stroke-width="12"/><path d="M36 52H164L150 136L118 172H82L50 136Z" fill="#ffd23f"/><path d="M36 52H72L84 136L82 172L50 136Z" fill="#d99a12"/><path d="M104 52H128L118 140L104 160Z" fill="#fff0b0"/><path d="M90 172H110L118 210H82Z" fill="#d99a12"/><path d="M58 210H142L152 238H48Z" fill="#ffd23f"/><path d="M58 210H84L78 238H48Z" fill="#d99a12"/><path d="M34 238H166L176 291H24Z" fill="#0e5a33"/></svg>
+<div style="position: absolute; left: calc(200 * var(--u)); top: calc(48 * var(--u)); width: calc(184 * var(--u)); display: flex; flex-direction: column; align-items: flex-start; gap: calc(6 * var(--u))"><span style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: calc(62 * var(--u)); line-height: calc(50 * var(--u)); text-transform: uppercase"><span style="display: block; font-size: calc(30 * var(--u)); line-height: calc(28 * var(--u)); color: #ffd23f">Buia</span>Money cup</span><span style="white-space: nowrap">Campeonato solo ou time</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u)); color: #ffd23f">Em breve</span></div>
 </div>
-</section>
 
-<section id="apps" style="background: #1A1821">
-<div style="max-width: 1120px; margin: 0 auto; padding: 72px 20px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.15">Aplicativos</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-
-<article style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; padding: 28px 24px; border-radius: 18px; background: #262330; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; align-items: center; gap: 16px">
-<svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true" style="flex: none"><rect width="72" height="72" rx="17" fill="#5B21B6"></rect><g fill="#FFFFFF"><rect x="16" y="39" width="8" height="16" rx="2.5"></rect><rect x="27" y="31" width="8" height="24" rx="2.5"></rect><rect x="37.500" y="35" width="8" height="20" rx="2.5"></rect><rect x="48" y="19" width="8" height="36" rx="2.5"></rect></g></svg>
-<div><h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 27px; line-height: 1.2">Buia FPS</h3><div style="color: #BDB6CA; font-size: 16px">Versão 1.3, 41 KB</div></div>
+<div style="position: absolute; left: 0; top: calc(710 * var(--u)); width: calc(390 * var(--u)); height: calc(301 * var(--u)); clip-path: polygon(0 calc(40 * var(--u)), 100% 0, 100% calc(301 * var(--u)), 0 calc(261 * var(--u))); background: #1746a2; color: #ffffff">
+<svg aria-hidden="true" viewBox="0 0 390 301" style="position: absolute; left: 0; top: 0; width: calc(390 * var(--u)); height: calc(301 * var(--u))"><path d="M390 0V301H146L258 0Z" fill="#103479"/><path d="M182 301L192 206L226 182H262L290 206V301Z" fill="#7fb0ff"/><path d="M182 301L192 206L226 182L222 301Z" fill="#4f86e0"/><path d="M216 118L244 108L268 118L266 158L244 180L222 164Z" fill="#8a5636"/><path d="M210 134L214 104L244 92L274 106L272 128L244 120Z" fill="#14201a"/><path d="M312 301V200L340 176H372L390 188V301Z" fill="#ffd23f"/><path d="M328 112L354 102L380 112L376 154L354 174L332 158Z" fill="#ffc79a"/><path d="M322 150L324 98L354 84L386 100V150L376 118L350 112L334 122Z" fill="#7a2d12"/><path d="M226 301L240 184L280 154H326L364 184L376 301Z" fill="#ff7a3d"/><path d="M226 301L240 184L280 154L292 196L274 301Z" fill="#d95c22"/><path d="M284 134H322L326 160L303 184L280 160Z" fill="#b87c50"/><path d="M268 70L304 58L338 70L334 122L304 148L274 126Z" fill="#d99a6c"/><path d="M318 62L338 70L334 122L304 148L316 104Z" fill="#b87c50"/><path d="M260 82L266 46L304 32L346 48L344 80L304 74Z" fill="#14201a"/><path d="M260 82L304 74L344 80L362 90L304 88Z" fill="#ffd23f"/><path d="M278 98L298 103L296 109L280 106ZM310 103L330 97L328 106L312 109Z" fill="#14201a"/></svg>
+<div style="position: absolute; left: calc(18 * var(--u)); top: calc(60 * var(--u)); width: calc(166 * var(--u)); display: flex; flex-direction: column; align-items: flex-start; gap: calc(6 * var(--u))"><span style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: calc(62 * var(--u)); line-height: calc(50 * var(--u)); text-transform: uppercase">Achar squad</span><span>Tá sem ninguém? Acha gente pra jogar</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u)); color: #ffd23f">Em breve</span></div>
 </div>
-<p style="margin: 0">Mostra o FPS real do jogo, na hora, enquanto você joga.</p>
-<ul style="margin: 0; padding-left: 20px; color: #D8D2E3; display: flex; flex-direction: column; gap: 6px">
-<li>Contador pequeno em cima do jogo</li>
-<li>Arraste para o canto que quiser</li>
-<li>Precisa do Android 8 ou mais novo e do app Shizuku</li>
-</ul>
-<a class="baixar" href="Buia-FPS.apk" download="Buia-FPS.apk" style="display: flex; align-items: center; justify-content: center; text-decoration: none; margin-top: auto; min-height: 54px; border: 0; border-radius: 10px; background: #7C3AED; color: #FFFFFF; font: 600 19px Barlow, sans-serif; cursor: pointer">Baixar Buia FPS</a>
-</article>
 
-<article style="flex: 1 1 340px; min-width: 0; box-sizing: border-box; padding: 28px 24px; border-radius: 18px; background: #262330; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; align-items: center; gap: 16px">
-<svg width="72" height="72" viewBox="18 18 72 72" aria-hidden="true" style="flex: none"><defs><linearGradient id="fogo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE047"></stop><stop offset="0.5" stop-color="#F97316"></stop><stop offset="1" stop-color="#DB2777"></stop></linearGradient></defs><rect x="18" y="18" width="72" height="72" rx="17" fill="#1B0B12"></rect><circle cx="54" cy="54" r="30.500" fill="none" stroke="#F97316" stroke-width="2.200"></circle><path d="M54 20v8M54 80v8M20 54h8M80 54h8" stroke="#FDE047" stroke-width="3" stroke-linecap="round"></path><g transform="translate(8.640 11.640) scale(0.84)"><path fill="url(#fogo)" d="M49.56,25.33 Q54,17.5 58.44,25.33 L81.06,65.17 Q85.5,73 76.50,73 L31.50,73 Q22.5,73 26.94,65.17 Z"></path></g><g transform="translate(6.480 8.920) scale(0.88)"><path fill="#1B0B12" fill-rule="evenodd" d="M43.68,42.88 L55.29,42.88 C60.28,42.88 63.29,45.38 63.29,49.42 C63.29,52.17 61.91,54.24 59.42,55.27 C62.60,56.22 64.32,58.54 64.32,61.72 C64.32,66.28 60.97,69.11 55.55,69.11 L43.68,69.11 Z M49.70,47.87 L49.70,53.20 L54.26,53.20 C56.24,53.20 57.27,52.26 57.27,50.54 C57.27,48.82 56.24,47.87 54.26,47.87 Z M49.70,57.85 L49.70,64.04 L54.86,64.04 C57.10,64.04 58.21,63.01 58.21,60.95 C58.21,58.88 57.10,57.85 54.86,57.85 Z"></path></g></svg>
-<div><h3 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 27px; line-height: 1.2">Buia Mouse Pro</h3><div style="color: #BDB6CA; font-size: 16px">Em desenvolvimento</div></div>
-</div>
-<p style="margin: 0">Jogue com teclado e mouse no celular.</p>
-<ul style="margin: 0; padding-left: 20px; color: #D8D2E3; display: flex; flex-direction: column; gap: 6px">
-<li>Coloque cada tecla onde quiser na tela</li>
-<li>Ajuste a sensibilidade do mouse</li>
-<li>Precisa do Android 11 ou mais novo e do app Shizuku</li>
-</ul>
-<div style="margin-top: auto; min-height: 54px; box-sizing: border-box; border: 2px dashed #6F6685; border-radius: 10px; color: #E6DDF7; font-weight: 600; font-size: 19px; display: flex; align-items: center; justify-content: center">Em breve</div>
-</article>
+<a href="apps.html" style="position: absolute; left: 0; top: calc(970 * var(--u)); width: calc(390 * var(--u)); height: calc(290 * var(--u)); clip-path: polygon(0 0, 100% calc(40 * var(--u)), 100% 100%, 0 100%); background: #b8371a; color: #ffffff; text-decoration: none; display: block">
+<svg aria-hidden="true" viewBox="0 0 390 290" style="position: absolute; left: 0; top: 0; width: calc(390 * var(--u)); height: calc(290 * var(--u))"><path d="M0 0H176L84 290H0Z" fill="#8f2810"/><path d="M58 34L164 54L176 70L134 290H8L46 44Z" fill="#14201a"/><path d="M62 50L156 68L114 290H22Z" fill="#ffd23f"/><path d="M62 50L98 57L50 290H22Z" fill="#ffe27f"/><path d="M58 138L70 106L102 98L130 118L132 152" fill="none" stroke="#14201a" stroke-width="13"/><path d="M88 146L118 112L100 152Z" fill="#b8371a"/><path d="M82 172L104 176L96 214L116 218L78 254L56 206L74 210Z" fill="#14201a"/></svg>
+<div style="position: absolute; left: calc(200 * var(--u)); top: calc(56 * var(--u)); width: calc(176 * var(--u)); display: flex; flex-direction: column; align-items: flex-start; gap: calc(6 * var(--u))"><span style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: calc(62 * var(--u)); line-height: calc(50 * var(--u)); text-transform: uppercase">Apps do Buia</span><span>Baixa o Buia FPS e vê o FPS real do jogo</span><span style="clip-path: polygon(calc(10 * var(--u)) 0, 100% 0, calc(100% - calc(10 * var(--u))) 100%, 0 100%); background: #ffd23f; color: #14201a; padding: calc(3 * var(--u)) calc(24 * var(--u)); font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u))">Entrar</span></div>
+</a>
 
-</div>
-</div>
-</section>
+<a href="https://discord.gg/u8CXsJVRjr" style="position: absolute; left: 0; top: calc(1220 * var(--u)); width: calc(390 * var(--u)); height: calc(196 * var(--u)); clip-path: polygon(0 0, 100% calc(40 * var(--u)), 100% 100%, 0 100%); background: #14201a; color: #ffffff; text-decoration: none; display: block">
+<div style="position: absolute; left: calc(18 * var(--u)); top: calc(40 * var(--u)); width: calc(350 * var(--u)); display: flex; flex-direction: column; align-items: flex-start; gap: calc(6 * var(--u))"><span style="font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 800; font-size: calc(46 * var(--u)); line-height: calc(42 * var(--u)); text-transform: uppercase">Vem pro Discord</span><span>Fica sabendo quando cada parte abrir</span><span style="clip-path: polygon(calc(10 * var(--u)) 0, 100% 0, calc(100% - calc(10 * var(--u))) 100%, 0 100%); background: #ffd23f; color: #14201a; padding: calc(3 * var(--u)) calc(24 * var(--u)); font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: calc(22 * var(--u)); line-height: calc(28 * var(--u))">Entrar</span></div>
+</a>
 
-<section id="instalar" style="max-width: 1120px; margin: 0 auto; padding: 72px 20px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.15">Como instalar</h2>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 32px 40px">
-
-<li style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; color: #C084FC">1</span>
-<strong style="font-size: 20px; font-weight: 600">Baixe o aplicativo</strong>
-<span style="color: #C9C3D4">Toque em Baixar e abra o arquivo quando terminar.</span>
-</li>
-
-<li style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; color: #C084FC">2</span>
-<strong style="font-size: 20px; font-weight: 600">Permita a instalação</strong>
-<span style="color: #C9C3D4">O Android vai avisar que o app vem de fora da Play Store. Para continuar, permita nas configurações.</span>
-</li>
-
-<li style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; color: #C084FC">3</span>
-<strong style="font-size: 20px; font-weight: 600">Ligue o Shizuku</strong>
-<span style="color: #C9C3D4">Instale o Shizuku e inicie pela depuração sem fio.</span>
-</li>
-
-<li style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; color: #C084FC">4</span>
-<strong style="font-size: 20px; font-weight: 600">Abra o app e jogue</strong>
-<span style="color: #C9C3D4">Libere a janela por cima do jogo e autorize o app no Shizuku.</span>
-</li>
-
-</ol>
-</section>
-
-<section id="discord" style="background: #3B2373">
-<div style="max-width: 1120px; margin: 0 auto; padding: 56px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 56px">
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.15">Participe no Discord</h2>
-<p style="margin: 0; color: #E6DDF7; max-width: 34em">Saiba das atualizações, conte o que achou e ajude a melhorar os aplicativos.</p>
-</div>
-<a href="https://discord.gg/u8CXsJVRjr" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 28px; border-radius: 10px; background: #FFFFFF; color: #2B1857; font-weight: 600; font-size: 19px; text-decoration: none">Entrar no Discord</a>
-</div>
-</section>
-
-<section id="duvidas" style="background: #1A1821">
-<div style="max-width: 1120px; margin: 0 auto; padding: 72px 20px; display: flex; flex-wrap: wrap; gap: 24px 56px">
-<h2 style="flex: 1 1 220px; margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 36px; line-height: 1.15">Dúvidas</h2>
-<div style="flex: 999 1 340px; min-width: 0">
-<details name="duvidas" open><summary>Por que o Android mostra um alerta?</summary><p>Porque o aplicativo não vem da Play Store. O Android avisa isso com qualquer arquivo baixado de um site. Você escolhe se quer permitir.</p></details>
-<details name="duvidas"><summary>O que é o Shizuku?</summary><p>É um aplicativo separado que dá ao Buia FPS o acesso de que ele precisa para funcionar. Ele é ligado pela depuração sem fio do próprio celular.</p></details>
-<details name="duvidas"><summary>E se o Shizuku não ligar no Android 17?</summary><p>A versão oficial 13.6 pode falhar no Android 17. Nesse caso, desinstale a oficial e use uma versão compatível, como o Shizuku+.</p></details>
-
-</div>
-</div>
-</section>
-
-<footer style="max-width: 1120px; margin: 0 auto; padding: 36px 20px 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; color: #BDB6CA; font-size: 16px">
-<a href="https://discord.gg/u8CXsJVRjr" target="_blank" rel="noopener" style="color: #D8D2E3">Fale comigo no Discord</a>
-<span>Aplicativos independentes, sem ligação com o Free Fire ou a Garena.</span>
-</footer>
-</div>
-<dialog id="janela" aria-labelledby="janela-titulo">
-<h2 id="janela-titulo">Baixando o Buia FPS</h2>
-<p>O download já vai começar. Se o navegador perguntar, confirme que quer baixar.</p>
-<p>Quando terminar, toque no arquivo para instalar.</p>
-<a href="#instalar" class="cheio">Ver como instalar</a>
-<button type="button" class="leve">Fechar</button>
-</dialog>
-<script>
-{
-const janela = document.getElementById('janela');
-document.querySelectorAll('.baixar').forEach(b => b.addEventListener('click', () => janela.showModal()));
-janela.querySelector('.leve').addEventListener('click', () => janela.close());
-janela.querySelector('.cheio').addEventListener('click', () => janela.close());
-}
-</script>
+<div style="position: absolute; left: calc(18 * var(--u)); top: calc(1430 * var(--u)); font-size: calc(14 * var(--u)); line-height: calc(20 * var(--u))">Site independente, sem vínculo com a Garena.</div>
+</main>
 </body>
 </html>
